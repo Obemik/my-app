@@ -1,22 +1,15 @@
-import logo from './logo.svg';
 import './App.css';
+import { BookCard } from './components/Book';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <h1>My Book List</h1>
+        <BookCard title="The Great Gatsby" author="F. Scott Fitzgerald" year="1925" />
+        <BookCard title="To Kill a Mockingbird" author="Harper Lee" year="1960" />
+        <BookCard title="1984" author="George Orwell" year="1949" />
+        
       </header>
     </div>
   );
